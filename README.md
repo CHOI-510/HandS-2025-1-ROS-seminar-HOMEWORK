@@ -1,0 +1,1 @@
+# HandS-2025-1-ROS-seminar-HOMEWORK
